@@ -1,6 +1,6 @@
 # Hi 👋, I'm Deepan Chakravarthy N
 
-### 💻 Aspiring Software Developer | Python Developer | Problem Solver
+### 💻 Software Developer | Python Developer | Problem Solver | ML Engineer
 
 Welcome to my GitHub profile! I'm a AIML student with a passion for programming, problem-solving, and continuous learning. I enjoy building projects, exploring new technologies, and strengthening my skills through hands-on practice and coding challenges.
 
